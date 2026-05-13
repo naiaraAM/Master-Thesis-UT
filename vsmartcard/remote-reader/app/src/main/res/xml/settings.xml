@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:title="Virtual Smart Card Reader Driver">
+
+        <Preference
+            android:title="Reader Driver Available on Github"
+            android:summary="@string/vpcd_config_info">
+
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://frankmorgner.github.io/vsmartcard/virtualsmartcard/README.html" />
+        </Preference>
+
+        <Preference
+            android:title="Scan Configuration"
+            android:summary="Scan QR code from vpcd-config to import the pairing configuration."
+            android:key="scan">
+        </Preference>
+
+        <EditTextPreference
+            android:key="ip"
+            android:defaultValue="middlepoint.test"
+            android:title="DNS name"
+            android:hint="URL or IP address"
+            android:inputType="textUri" />
+
+        <EditTextPreference
+            android:key="port"
+            android:defaultValue="5060"
+            android:title="DNS port"
+            android:inputType="number"
+            android:hint="Default: 5060" />
+
+        <CheckBoxPreference
+            android:key="listen"
+            android:defaultValue="false"
+            android:title="@string/hint_vpcd_listen"
+            android:hint="Default: false" />
+
+        <Preference
+            android:key="pairing_id"
+            android:title="Pairing ID"
+            android:summary="XXXXXXXXXXXXXXX" />
+
+        <Preference
+            android:key="device_id"
+            android:title="Device ID"
+            android:summary="XXXXXXXXXXXXXXX" />
+
+        <Preference
+        android:key="qr_secret"
+        android:title="QR Secret"
+        android:summary="XXXXXXXXXXXXXXX" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Contactless Smart Card Communication">
+
+        <Preference
+            android:title="NFC System Settings"
+            android:summary="NFC needs to be enabled for contactless communication with the smart card"
+            android:key="nfcSettings">
+        </Preference>
+
+        <ListPreference
+            android:key="delay"
+            android:defaultValue="250"
+            android:title="Delay for Card Presence Check"
+            android:entries="@array/strDelays"
+            android:entryValues="@array/intDelays" />
+
+        <ListPreference
+            android:key="timeout"
+            android:defaultValue="500"
+            android:title="Delay for Card Response"
+            android:entries="@array/strTimeouts"
+            android:entryValues="@array/intTimeouts" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
