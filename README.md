@@ -1,6 +1,6 @@
 # Master thesis
 
-**Title:** Using a mobile device as an NFC card reader for a desktop computer.
+**Title:** Secure communication architecture for virtual smartcard reader
 
 **Author:** Naiara Alonso Montes, [naiara@ut.ee](mailto:naiara@ut.ee)
 
